@@ -7,6 +7,8 @@ All notable changes to this project are documented in this file. The format is b
 
 ## Unreleased
 
+## 1.0.0-rc.0 - 2026.11.30
+
 ### Added
 
 - Options for a single call: `channel.method.with({ timeout, signal })(...args)` sets a timeout of its own and cancels
